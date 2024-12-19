@@ -2,11 +2,7 @@
 
 This page provides instructions for setting up the required environment to run the scripts.
 
-## Prerequisites
-1. Python 3 or later
-2. GDAL library
-
-## Required Python Modules
+## Required Modules in Python3 or later:
 - numpy
 - matplotlib
 - scipy
