@@ -88,7 +88,7 @@ The script generates various plots to analyze the estimated **a_n** values. Thes
 ### 🖼 Example Plots:
 - **Spatial Distribution of a_n Values:** Shows how the calibration parameters vary across different areas.
 - **Histogram of a_n Values:** Displays the frequency distribution of estimated **a_n** values.
-- **Time-Series Evolution of a_n:** Visualizes how the **mean a_n values** change over time.
+- **Time-Series Evolution of a_n:** Visualises how the **mean a_n values** change over time.
 
 ### 📌 Sample Plots:
 
@@ -114,14 +114,17 @@ After running the script, the estimated **mean a_n values** are stored in:
 
 ```bash
 /work/scratch-pw2/earyma/Data/an.txt
+```
 
 ## 📝 4. Example Console Output
 
 Here is an example of what you will see when the script runs successfully:
 
+```bash
 Final mean value for a(1) is 0.536795
 Final mean value for a(2) is 0.350136
 Final mean values written to /work/scratch-pw2/earyma/Data/an.txt.
+```
 
 📌 The values in an.txt can be used in later steps if the user chooses.
 
