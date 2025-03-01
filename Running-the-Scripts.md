@@ -57,13 +57,16 @@ nlook = 1
 
 You can run the script using:
 
+```ini
 python PhaseBias_01_Read_Data.py
 
+```
 
 ## 📜 Example Console Output
 
 Below is a **sample console** output when running the script:
 
+```ini
 Root Path: /gws/nopw/j04/nceo_geohazards_vol1/public/LiCSAR_products/82/082D_05125_020000/
 Output Path: /work/scratch-pw2/earyma
 Frame: 082D_05125_020000
@@ -98,6 +101,8 @@ Finished reading all coherence data.
 ...
 354-days:    Number of IFGs: 172   Missing IFGs: 10
 360-days:    Number of IFGs: 172   Missing IFGs: 9
+
+```
 
 ## 🏁 Next Steps
 
