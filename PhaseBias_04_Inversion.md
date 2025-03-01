@@ -1,0 +1,87 @@
+# 🌀 PhaseBias_04_Inversion.py
+
+This script estimates **phase bias terms** for the base interferograms using short-term loop closures as input. The bias terms derived in this step serve as the foundation for **correcting other short-term interferograms**.
+
+---
+
+## 📌 Workflow
+
+### **1️⃣ Masking Noisy Loop Closures**
+✔ A **moving average** is applied to account for seasonal fluctuations.  
+✔ A **circular moving average** (mean of complex values over time) is computed for each pixel.  
+✔ The **distance of each loop closure from the moving average** is calculated:  
+   - If this distance exceeds a **threshold (2σ)**, it is masked as noisy.  
+   - The **circular standard deviation (σ)** is computed using the **von Mises distribution** (circular normal distribution).  
+
+---
+
+### **2️⃣ Refined Loop Closures**
+✔ Masked loop closures, denoted as **Δφᵣ(i,i+2) and Δφᵣ(i,i+3)**, serve as **primary observations** for phase bias estimation.
+
+---
+
+### **3️⃣ First Inversion (Without Temporal Smoothing)**
+✔ **Estimates bias terms** that can be directly corrected from observed loop closures.
+
+---
+
+### **4️⃣ Second Inversion (With Temporal Smoothing)**
+✔ Introduces **temporal smoothing constraints** to estimate additional bias terms that **cannot be directly derived** from loop closures.  
+✔ The **smoothing constraint** ensures that bias terms evolve **consistently over time**.
+
+---
+
+### **5️⃣ Combining Results**
+✔ The bias terms from the **first inversion** are **merged** with the results of the **second inversion** to ensure **complete estimation**.
+
+---
+
+## 📂 **Input Requirements**
+🔹 **Short-term loop closures** (from **`PhaseBias_02_Loop_Closures.py`**).  
+🔹 **Configuration parameters** (e.g., thresholds, smoothing settings) from `config.txt`.  
+
+---
+
+## 📂 **Output Files**
+📌 **Phase Bias Terms:**  
+✔ `X_base_ifgs_biases.npy` – Stores estimated phase bias terms for base interferograms.  
+✔ Saved in: `Data/` directory (under `output_path` from `config.txt`).  
+
+---
+
+## 🖥 **Console Output Example**
+```bash
+estimate_an_values is  no
+Using default 'an' values from the config file.
+Final values - a1: 0.5, a2: 0.36
+Reading all ifgs...
+Reading ifgs completed.
+
+Reading all coherence data...
+Reading coherence data completed.
+
+Reading all loop closures...
+Reading loop closures completed.
+Extracting the required interferograms (up to 3 epochs), and the corresponding loop closures for inversion...
+Masking noisy loop closures using circular moving average and standard deviation of the loop closures in time:
+
+Calculating the moving average for 12 loop closures, followed by masking noisy loop closures...
+This may take a while, as it depends on the number of loops and the size of your dataset.
+
+Calculating the moving average for 18 loop closures, followed by masking noisy loop closures...
+This may take a while, as it depends on the number of loops and the size of your dataset.
+
+Masking of noisy loop closures is completed.
+Preparing the design matrix and observation vector for the inversion step...
+
+Starting the first inversion (without temporal smoothing constraints).
+This step estimates the bias terms that can be corrected based on observed loop closures.
+Progress: [================================================= ]99%
+First inversion (without temporal smoothing constraints) completed.
+
+Starting the second inversion (with temporal smoothing constraints).
+This step estimates all bias terms, including those that cannot be corrected, using temporal smoothing constraints.
+Progress: [================================================= ]99%
+Second inversion (with temporal smoothing constraints) completed.
+
+Inversion process completed. Results saved to: /work/scratch-pw2/earyma/Data/X_base_ifgs_biases.npy
