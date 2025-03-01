@@ -8,11 +8,9 @@ Loop closures, Δφ, are calculated for the epochs between `i` and `k` and are d
 $$
 \Delta\phi_{(i,k)} = \left| \phi_{(i,k)} - \sum_{t=i}^{k} \phi_{(t,t+1)} \right|_{2\pi}
 $$
-
 Where:
-- **`φ_{(i,j)}`**: Represents the phase difference for a pixel in the interferogram formed between epochs `i` and `j`.
-- **`|.|_{2\pi}`**: Indicates that the result is wrapped modulo `2\pi` (i.e., values range from `-π` to `π`).
-
+- **φ(i,j)**: Represents the phase difference for a pixel in the interferogram formed between epochs *i* and *j*.
+- **|.|₂π**: Indicates that the result is wrapped modulo 2π (i.e., values range from -π to π).
 
 
 ### 🔹 Key Information
