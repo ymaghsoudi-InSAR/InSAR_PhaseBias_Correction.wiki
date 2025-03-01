@@ -42,7 +42,7 @@ The script generates the following files:
 ```bash
 python PhaseBias_02_Loop_Closures.py
 
-📊 Example Console Output
+## 📊 Example Console Output
 Below is an example of the script execution using the test dataset:
 
 Calculating all 6, 12, and 18 loop closures.
