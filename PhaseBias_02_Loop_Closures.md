@@ -32,7 +32,7 @@ The script generates the following files:
 | `All_loops_start_end.pkl` | Dictionary storing calculated loop closures. |
 | **Report Summary** | Provides statistics on the number of generated and missing loop closures. |
 
-📌 **All output files are stored in:**  
+**All output files are stored in:**  
 📁 `Data/` **under the `output_path` defined in `config.txt`.**
 
 ---
