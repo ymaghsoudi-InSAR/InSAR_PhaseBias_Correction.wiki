@@ -10,8 +10,9 @@ The calibration parameters **a_n** are estimated by computing the ratio between:
 ### 📌 Formula:
 
 $$
-\Delta\phi_{(i,k)} = \left| \phi_{(i,k)} - \sum_{t=i}^{k} \phi_{(t,t+1)} \right|_{2\pi}
+a_n = \frac{\left| \varphi(i,i+l) - \sum_{t=i}^{i+l} \varphi(t,t+1+n) \right|_{2\pi}}{\left| \varphi(i,i+l) - \sum_{t=i}^{i+l} \varphi(t,t+1) \right|_{2\pi}}
 $$
+
 
 
 
