@@ -20,27 +20,27 @@ This approach ensures **phase wrapping issues** are handled properly, leading to
 <p align="center">
   <img src="https://github.com/ymaghsoudi-InSAR/InSAR_PhaseBias_Correction/blob/main/images/loop_closure_time_series.png" alt="Loop Closure Time-Series Masking" width="600">
 </p>
-
----
-
-### **2️⃣ Refined Loop Closures**
+ 
 ✔ Masked loop closures, denoted as **Δφᵣ(i,i+2) and Δφᵣ(i,i+3)**, serve as **primary observations** for phase bias estimation.
 
 ---
 
-### **3️⃣ First Inversion (Without Temporal Smoothing)**
-✔ **Estimates bias terms** that can be directly corrected from observed loop closures.
+### **2️⃣ Inversion**  
+
+The phase bias estimation follows an **empirical mitigation strategy** (Maghsoudi et al., 2022), using **refined loop closures** to estimate unknown phase bias terms in short-term interferograms. Since the system is underdetermined, we incorporate **linear constraints** that relate biases in longer and shorter interferograms, making the system solvable through **least squares inversion**. To account for missing interferograms, **temporal smoothing constraints** are applied, ensuring bias terms evolve consistently over time. The final phase bias estimates combine both **directly estimated** and **interpolated** bias terms for complete correction.  
 
 ---
 
-### **4️⃣ Second Inversion (With Temporal Smoothing)**
-✔ Introduces **temporal smoothing constraints** to estimate additional bias terms that **cannot be directly derived** from loop closures.  
-✔ The **smoothing constraint** ensures that bias terms evolve **consistently over time**.
+✔ **First Inversion (Without Temporal Smoothing)**  
+   - Estimates bias terms that can be directly corrected from observed loop closures.  
+   - Provides an initial solution based on available loop closure data.  
 
----
+✔ **Second Inversion (With Temporal Smoothing)**  
+   - Introduces **temporal smoothing constraints** to estimate bias terms **not directly derivable** from loop closures.  
+   - Ensures that bias terms evolve **consistently over time**, filling in gaps due to missing data.  
 
-### **5️⃣ Combining Results**
-✔ The bias terms from the **first inversion** are **merged** with the results of the **second inversion** to ensure **complete estimation**.
+✔ **Combining Results**  
+   - The bias terms from the **first inversion** are **merged** with those from the **second inversion**, ensuring a complete estimation of phase biases.
 
 ---
 
