@@ -28,9 +28,7 @@ The input dataset consists of **wrapped interferograms** and their corresponding
 📂 metadata/
     ├── landmask.geo.tif   # Optional land mask
 
-
-
-
+```
 Each interferometric pair is stored in a subdirectory named using the format **`yyyymmdd_yyyymmdd`**, where `yyyymmdd` represents the dates of the acquisitions used to form the interferogram.
 
 ✅ **Wrapped Phase Files** (`.geo.diff_pha.tif`)  
