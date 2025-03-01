@@ -9,7 +9,10 @@ The calibration parameters **a_n** are estimated by computing the ratio between:
 
 ### 📌 Formula:
 
-a_n = |φ(i,i+l) - Σ(t=i to i+l)φ(t,t+1+n)|_2π / |φ(i,i+l) - Σ(t=i to i+l)φ(t,t+1)|_2π
+$$
+a_n = \frac{\left| \varphi(i,i+l) - \sum_{t=i}^{i+l} \varphi(t,t+1+n) \right|_{2\pi}}
+{\left| \varphi(i,i+l) - \sum_{t=i}^{i+l} \varphi(t,t+1) \right|_{2\pi}}
+$$
 
 
 where:
@@ -37,8 +40,8 @@ This script requires the following **input data**:
 ## 📤 Outputs
 
 ### ✅ **1. Mean a_n Values**
-- The script calculates **all possible a_n values** and outputs the final **mean a_n values** over time.
-- These values are stored in **`/Data/Mean_an_values.pkl`** for later use.
+- The script calculates **mean a_n values** averaged over time.
+- These values are stored in **`/Data/an.txt`** for later use.
 
 **Example Console Output:**
 ```bash
