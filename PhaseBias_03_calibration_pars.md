@@ -9,6 +9,9 @@ The calibration parameters **a_n** are estimated by computing the ratio between:
 
 ### 📌 Formula:
 
+<script type="text/javascript" async 
+src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/MathJax.js?config=TeX-AMS_HTML"></script>
+
 $$ a_n = \frac{\left| \varphi(i,i+l) - \sum_{t=i}^{i+l} \varphi(t,t+1+n) \right|_{2\pi}} {\left| \varphi(i,i+l) - \sum_{t=i}^{i+l} \varphi(t,t+1) \right|_{2\pi}} $$
 
 
