@@ -1,4 +1,4 @@
-# 📌 PhaseBias_02_Loop_Closures.py
+# PhaseBias_02_Loop_Closures.py
 
 This script calculates **loop closures (Δφ)** using the interferograms imported in the first step. Loop closures, Δφ, are calculated for the epochs between `i` and `k` and are defined as:
 
