@@ -13,6 +13,14 @@ This script estimates **phase bias terms** for the base interferograms using sho
    - If this distance exceeds a **threshold (2σ)**, it is masked as noisy.  
    - The **circular standard deviation (σ)** is computed using the **von Mises distribution** (circular normal distribution).  
 
+📌 **Illustration of Loop Closure Time-Series Masking**  
+The following figure demonstrates **two example loop closure time-series**, showcasing how the algorithm effectively masks **outlier loop closures**.  
+This approach ensures **phase wrapping issues** are handled properly, leading to **more accurate loop closure measurements**:
+
+<p align="center">
+  <img src="https://github.com/ymaghsoudi-InSAR/InSAR_PhaseBias_Correction/blob/main/images/loop_closure_time_series.png" alt="Loop Closure Time-Series Masking" width="600">
+</p>
+
 ---
 
 ### **2️⃣ Refined Loop Closures**
