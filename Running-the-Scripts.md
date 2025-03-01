@@ -1,4 +1,4 @@
-# 🛰 Running the Scripts for Phase Bias Correction  
+# Running the Scripts for Phase Bias Correction  
 
 This guide provides step-by-step instructions on how to run the scripts in this repository using the **test dataset**. Each script's purpose, expected inputs, and sample outputs are provided for reference.
 
@@ -49,6 +49,6 @@ output_path = /work/scratch-pw2/earyma
 LiCSAR_data = yes
 frame = 082D_05125_020000
 start = 20170522
-end = 20210101
+end = 20210501
 interval = 6
 nlook = 1
