@@ -49,6 +49,7 @@ python PhaseBias_02_Loop_Closures.py
 ## 📊 Example Console Output
 Below is an example of the script execution using the test dataset:
 
+```ini
 Calculating all 6, 12, and 18 loop closures.
 Progress: [==================================================] 100%
 Finished calculating the loop closures.
@@ -115,6 +116,7 @@ Loop Closure 360 - 6: Generated = 23
 Loop Closure 360 - 12: Generated = 88
 Loop Closure 360 - 18: Generated = 111
 Loop Closure 360 - 24: Generated = 133
+```
 
 ## 🏁 Next Steps
 Once the loop closures are successfully computed, you can proceed to the next step:
