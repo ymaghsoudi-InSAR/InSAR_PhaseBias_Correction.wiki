@@ -52,3 +52,52 @@ start = 20170522
 end = 20210501
 interval = 6
 nlook = 1
+
+```
+
+You can run the script using:
+python PhaseBias_01_Read_Data.py
+
+## 📜 Example Console Output
+
+Below is a **sample console** output when running the script:
+
+Root Path: /gws/nopw/j04/nceo_geohazards_vol1/public/LiCSAR_products/82/082D_05125_020000/
+Output Path: /work/scratch-pw2/earyma
+Frame: 082D_05125_020000
+Start Date: 20170522
+End Date: 20210101
+Interval: 6
+nlook: 1
+LiCSAR_data: yes
+
+Reading data from the path: /gws/nopw/j04/nceo_geohazards_vol1/public/LiCSAR_products/82/082D_05125_020000/interferograms/
+Reading wrapped phases: [==================================================] 100%
+Finished reading all interferograms.
+Reading coherence data: [==================================================] 100%
+Finished reading all coherence data.
+
+--------------------------------------------
+📊 **Report on the number of IFGs and missing IFGs per category:**
+--------------------------------------------
+
+6-days:      Number of IFGs: 227   Missing IFGs: 13
+12-days:     Number of IFGs: 225   Missing IFGs: 14
+18-days:     Number of IFGs: 225   Missing IFGs: 13
+24-days:     Number of IFGs: 224   Missing IFGs: 13
+30-days:     Number of IFGs: 222   Missing IFGs: 14
+36-days:     Number of IFGs: 221   Missing IFGs: 14
+42-days:     Number of IFGs: 220   Missing IFGs: 14
+48-days:     Number of IFGs: 219   Missing IFGs: 14
+54-days:     Number of IFGs: 218   Missing IFGs: 14
+60-days:     Number of IFGs: 217   Missing IFGs: 14
+66-days:     Number of IFGs: 216   Missing IFGs: 14
+72-days:     Number of IFGs: 216   Missing IFGs: 13
+...
+354-days:    Number of IFGs: 172   Missing IFGs: 10
+360-days:    Number of IFGs: 172   Missing IFGs: 9
+
+## 🏁 Next Steps
+
+Once the data has been successfully read and stored, you can proceed to the next step:
+👉 [PhaseBias_02_Loop_Closures.py](https://github.com/ymaghsoudi-InSAR/wiki/PhaseBias_02_Loop_Closures)
