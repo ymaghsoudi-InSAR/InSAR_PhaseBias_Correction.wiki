@@ -1,11 +1,19 @@
 
-# Running the Scripts for Phase Bias Correction
+# Data Preparation for Phase Bias Correction
 
-This guide provides step-by-step instructions on how to run the scripts in this repository using the **test dataset**. It explains the required **input data structure, configuration settings,** and **expected outputs** at each step.
+This guide provides instructions on how to prepare the input data before running the scripts in this repository. It explains the required input data structure, configuration settings, and dataset organization.
+
 
 ---
 
 ## 📌 Prerequisites
+Before preparing the data, ensure that you have:
+✔ Installed all required dependencies (**see the [Installation Guide](https://github.com/ymaghsoudi-InSAR/wiki/Installation)).
+✔ Downloaded the test dataset (**see the [main repository page](https://github.com/ymaghsoudi-InSAR)).
+✔ Organized the input interferograms and coherence data correctly (see below).
+✔ Properly configured the **`config.txt`** file (**see below**).
+
+
 Before running the scripts, ensure you have:  
 ✔ Installed all required dependencies (**see the [Installation Guide](https://github.com/ymaghsoudi-InSAR/wiki/Installation)**).  
 ✔ Downloaded the **test dataset** (**see the [main repository page](https://github.com/ymaghsoudi-InSAR)**).  
