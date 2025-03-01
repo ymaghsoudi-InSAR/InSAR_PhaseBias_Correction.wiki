@@ -16,6 +16,7 @@ Before preparing the data, ensure that you have:
 ✔ Organized the **input interferograms** and **coherence data** correctly (**see below**).  
 
 ✔ Properly configured the **`config.txt`** file (**see below**).  
+
 ---
 
 ## 📂 Input Data Structure
