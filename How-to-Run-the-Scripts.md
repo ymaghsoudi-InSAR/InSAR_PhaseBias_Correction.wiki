@@ -77,5 +77,15 @@ a2_12_day = 0.297
 a3_12_day = 0.24
 a4_12_day = 0.22
 
+### 🔹 Key Parameters
+
+| Parameter              | Description |
+|------------------------|-------------|
+| **root_path / output_path** | Define where the input data is stored and where the output should be saved. |
+| **LiCSAR_data / frame** | If set to `yes`, data will be automatically fetched from the LiCSAR portal (available for COMET-LiCSAR users on JASMIN). |
+| **start / end** | Defines the time range of interferograms to process. |
+| **interval** | Defines whether the dataset consists of 6-day or 12-day interferograms. |
+| **nlook** | Multilooking factor (e.g., `10` reduces data resolution by a factor of `10`). |
+| **estimate_an_values** | If `yes`, the script will estimate `a_n` values from the dataset (requires long-term interferograms). Otherwise, predefined values will be used. |
 
 
