@@ -49,13 +49,34 @@ Reading coherence data completed.
 
 Reading all loop closures...
 Reading loop closures completed.
+Reading all coherence data...
+Reading coherence data completed.
 
-Final mean value for a(1) is 0.536795
-Final mean value for a(2) is 0.350136
-Final mean values written to /work/scratch-pw2/earyma/Data/an.txt.
+Reading all loop closures...
+Reading loop closures completed.
+Mean of the 18th a(1) is 0.488304
+Mean of the 19th a(1) is 0.597939
+Mean of the 20th a(1) is 0.489935
+Mean of the 21th a(1) is 0.601522
+Mean of the 22th a(1) is 0.556704
+Mean of the 23th a(1) is 0.612514
+Mean of the 24th a(1) is 0.540485
+....
+Mean of the 175th a(1) is 0.403137
+Mean of the 176th a(1) is 0.454958
+
+Mean of the 18th a(2) is 0.305233
+Mean of the 19th a(2) is 0.348374
+Mean of the 20th a(2) is 0.372120
+Mean of the 21th a(2) is 0.316868
+Mean of the 22th a(2) is 0.379748
+Mean of the 23th a(2) is 0.425627
+Mean of the 24th a(2) is 0.355738
+...
+Mean of the 175th a(2) is 0.304622
+Mean of the 176th a(2) is 0.328478
 
 ```
-📌 The values in an.txt can be used in later steps if the user chooses.
 
 ## 📊 2. Visualisations
 
@@ -99,7 +120,7 @@ Final mean value for a(1) is 0.536795
 Final mean value for a(2) is 0.350136
 Final mean values written to /work/scratch-pw2/earyma/Data/an.txt.
 
-The estimated mean a_n values are now saved and ready for further processing.
+📌 The values in an.txt can be used in later steps if the user chooses.
 
 ## ✅ Next Steps
 Now that the calibration parameters a_n have been estimated, you can proceed to the next step:
