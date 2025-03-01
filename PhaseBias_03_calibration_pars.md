@@ -16,6 +16,7 @@ $$
 
 
 
+
 where:
 - **φ(i,i+l)**: Long-term interferogram connecting epoch **i** to **i+l**.
 - **φ(t,t+1)**: Base interferogram (short-term reference).
