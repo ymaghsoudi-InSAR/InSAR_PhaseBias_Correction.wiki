@@ -1,9 +1,6 @@
 # 📌 PhaseBias_02_Loop_Closures.py
 
-This script calculates **loop closures (Δφ)** using the interferograms imported in the first step.
-
-## 🔹 Definition of Loop Closures
-Loop closures, Δφ, are calculated for the epochs between `i` and `k` and are defined as:
+This script calculates **loop closures (Δφ)** using the interferograms imported in the first step. Loop closures, Δφ, are calculated for the epochs between `i` and `k` and are defined as:
 
 $$
 \Delta\phi_{(i,k)} = \left| \phi_{(i,k)} - \sum_{t=i}^{k} \phi_{(t,t+1)} \right|_{2\pi}
@@ -12,15 +9,6 @@ $$
 Where:
 - **φ(i,j)**: Represents the phase difference for a pixel in the interferogram formed between epochs *i* and *j*.
 - **|.|₂π**: Indicates that the result is wrapped modulo 2π (i.e., values range from -π to π).
-
-
-### 🔹 Key Information
-- **Nonzero loop closure** is primarily associated with changes in the **scattering and electrical properties** of the ground surface due to spatial filtering/multilooking.
-- The calculated loop closures are based on the **minimum temporal-baseline interferograms** defined in the configuration file (parameter: `interval`).
-- These may represent:
-  - **12-6 and 18-6 closures** (or 24-12 closures), **Δφ_(i,i+2)**
-  - **18-6 and 36-12 closures**, **Δφ_(i,i+3)**  
-  The distinction depends on whether the base interferograms are **6-day** or **12-day intervals**.
 
 ---
 
