@@ -78,7 +78,7 @@ a3_12_day = 0.24
 a4_12_day = 0.22
 
 
-## 🔹 Key Parameters
+### 🔹 Key Parameters
 
 | Parameter              | Description |
 |------------------------|-------------|
