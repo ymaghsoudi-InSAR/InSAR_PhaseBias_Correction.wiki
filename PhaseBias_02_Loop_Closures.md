@@ -10,8 +10,9 @@ $$
 $$
 
 Where:
-- **φ_(i,j)**: Represents the phase difference for a pixel in the interferogram formed between epochs `i` and `j`.
-- **|.|_2π**: Indicates that the result is wrapped modulo **2π** (i.e., values range from -π to π).
+- **$ \phi_{(i,j)} $**: Represents the phase difference for a pixel in the interferogram formed between epochs $ i $ and $ j $.
+- **$ |.|_{2\pi} $**: Indicates that the result is wrapped modulo $ 2\pi $ (i.e., values range from $ -\pi $ to $ \pi $).
+
 
 ### 🔹 Key Information
 - **Nonzero loop closure** is primarily associated with changes in the **scattering and electrical properties** of the ground surface due to spatial filtering/multilooking.
