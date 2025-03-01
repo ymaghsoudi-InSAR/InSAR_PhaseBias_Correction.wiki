@@ -40,8 +40,11 @@ The script generates the following files:
 ## 🚀 Usage
 1. Ensure the interferograms from the first script (`PhaseBias_01_Read_Data.py`) are available.
 2. Run the script using the following command:
-```bash
+
+```ini
 python PhaseBias_02_Loop_Closures.py
+
+```
 
 ## 📊 Example Console Output
 Below is an example of the script execution using the test dataset:
