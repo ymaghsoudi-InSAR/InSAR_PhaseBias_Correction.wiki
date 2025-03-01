@@ -16,21 +16,6 @@ Before preparing the data, ensure that you have:
 ✔ Organized the **input interferograms** and **coherence data** correctly (**see below**).  
 
 ✔ Properly configured the **`config.txt`** file (**see below**).  
-
-
-## 📌 Prerequisites
-Before preparing the data, ensure that you have:
-✔ Installed all required dependencies (**see the [Installation Guide](https://github.com/ymaghsoudi-InSAR/wiki/Installation)**).
-✔ Downloaded the test dataset (**see the [main repository page](https://github.com/ymaghsoudi-InSAR)**).
-✔ Organized the input interferograms and coherence data correctly (see below).
-✔ Properly configured the **`config.txt`** file (**see below**).
-
-
-Before running the scripts, ensure you have:  
-✔ Installed all required dependencies (**see the [Installation Guide](https://github.com/ymaghsoudi-InSAR/wiki/Installation)**).  
-✔ Downloaded the **test dataset** (**see the [main repository page](https://github.com/ymaghsoudi-InSAR)**).  
-✔ Properly configured the **`config.txt`** file (**see below**).  
-
 ---
 
 ## 📂 Input Data Structure
