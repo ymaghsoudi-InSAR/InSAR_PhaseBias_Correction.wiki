@@ -10,8 +10,9 @@ $$
 $$
 
 Where:
-- **$ \phi_{(i,j)} $**: Represents the phase difference for a pixel in the interferogram formed between epochs $ i $ and $ j $.
-- **$ |.|_{2\pi} $**: Indicates that the result is wrapped modulo $ 2\pi $ (i.e., values range from $ -\pi $ to $ \pi $).
+- **φ(i,j)**: Represents the phase difference for a pixel in the interferogram formed between epochs *i* and *j*.
+- **|.|₂π**: Indicates that the result is wrapped modulo 2π (i.e., values range from -π to π).
+
 
 
 ### 🔹 Key Information
@@ -37,9 +38,9 @@ The script generates the following files:
 
 ---
 
-## 🚀 Usage
-1. Ensure the interferograms from the first script (`PhaseBias_01_Read_Data.py`) are available.
-2. Run the script using the following command:
+## ✅ Example Execution  
+
+Run the script using the following command:
 
 ```ini
 python PhaseBias_02_Loop_Closures.py
