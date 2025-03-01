@@ -16,7 +16,17 @@ Before running the scripts, ensure you have:
 ## 📂 Input Data Structure
 The input dataset consists of **wrapped interferograms** and their corresponding **coherence data**, organized as follows:
 
-📂 interferograms/ ├── 📂 20180512_20180518/ │ ├── 20180512_20180518.geo.diff_pha.tif # Wrapped phase │ ├── 20180512_20180518.geo.cc.tif # Coherence data ├── 📂 20180518_20180524/ │ ├── 20180518_20180524.geo.diff_pha.tif │ ├── 20180518_20180524.geo.cc.tif ├── ... (other interferometric pairs) 📂 metadata/ ├── landmask.geo.tif # Optional land mask
+📂 interferograms/
+    ├── 📂 20180512_20180518/
+    │      ├── 20180512_20180518.geo.diff_pha.tif  # Wrapped phase
+    │      ├── 20180512_20180518.geo.cc.tif        # Coherence data
+    ├── 📂 20180518_20180524/
+    │      ├── 20180518_20180524.geo.diff_pha.tif
+    │      ├── 20180518_20180524.geo.cc.tif
+    ├── ... (other interferometric pairs)
+📂 metadata/
+    ├── landmask.geo.tif   # Optional land mask
+
 
 Each interferometric pair is stored in a subdirectory named using the format **`yyyymmdd_yyyymmdd`**, where `yyyymmdd` represents the dates of the acquisitions used to form the interferogram.
 
