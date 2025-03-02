@@ -128,8 +128,9 @@ Final mean values written to /work/scratch-pw2/earyma/Data/an.txt.
 
 📌 The values in an.txt can be used in later steps if the user chooses.
 
-## ✅ Next Steps
+
+## 🏁 Next Steps
 Now that the calibration parameters a_n have been estimated, you can proceed to the next step:
-➡ [PhaseBias_04_Inversion.py](https://github.com/ymaghsoudi-InSAR/InSAR_PhaseBias_Correction/wiki/PhaseBias_04_Inversion.py) to apply phase bias correction.
+👉 [PhaseBias_04_Inversion.py](https://github.com/ymaghsoudi-InSAR/InSAR_PhaseBias_Correction/wiki/PhaseBias_04_Inversion.py) to apply phase bias correction.
 
 
