@@ -45,7 +45,7 @@ This script requires the following **input data**:
 - The script calculates **mean a_n values** averaged over time.
 - These values are stored in **`/Data/an.txt`** for later use.
 
-**Example Console Output:**
+## 🖥 Example Console Output:
 ```bash
 Reading all coherence data... 
 Reading coherence data completed.
@@ -116,7 +116,7 @@ After running the script, the estimated **mean a_n values** are stored in:
 /work/scratch-pw2/earyma/Data/an.txt
 ```
 
-## ✅  Example Console Output
+## 🖥  Example Console Output
 
 Here is an example of what you will see when the script runs successfully:
 
