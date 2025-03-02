@@ -91,6 +91,8 @@ Progress: [================================================= ]99%
 Second inversion (with temporal smoothing constraints) completed.
 
 Inversion process completed. Results saved to: /work/scratch-pw2/earyma/Data/X_base_ifgs_biases.npy
+
+```
 ---
 ## 🏁 Next Steps
 After solving for the bias terms, you can proceed to the next step:
