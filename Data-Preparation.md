@@ -95,4 +95,9 @@ a4_12_day = 0.22
 | **nlook** | Multilooking factor (e.g., `10` reduces data resolution by a factor of `10`). |
 | **estimate_an_values** | If `yes`, the script will estimate `a_n` values from the dataset (requires long-term interferograms). Otherwise, predefined values will be used. |
 
+---
 
+## 🏁 Next Steps
+
+After data preparation, you can start running the scripts :
+👉 (https://github.com/ymaghsoudi-InSAR/wiki/Running-the-Scripts)
