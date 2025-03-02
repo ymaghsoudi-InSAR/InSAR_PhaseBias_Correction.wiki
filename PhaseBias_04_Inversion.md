@@ -10,6 +10,7 @@ This script estimates **phase bias terms** for the base interferograms using sho
 🔹 **Short-term loop closures** (from **`PhaseBias_02_Loop_Closures.py`**).  
 🔹 **Configuration parameters** (e.g., thresholds, smoothing settings) from `config.txt`.  
 
+---
 
 ### **2️⃣ Masking Noisy Loop Closures**
 ✔ A **moving average** is applied to account for seasonal fluctuations.  
@@ -34,7 +35,6 @@ This approach ensures **phase wrapping issues** are handled properly, leading to
 
 The phase bias estimation follows an **empirical mitigation strategy** (Maghsoudi et al., 2022), using **refined loop closures** to estimate unknown phase bias terms in short-term interferograms. Since the system is underdetermined, we incorporate **linear constraints** that relate biases in longer and shorter interferograms, making the system solvable through **least squares inversion**. To account for missing interferograms, **temporal smoothing constraints** are applied, ensuring bias terms evolve consistently over time. The final phase bias estimates combine both **directly estimated** and **interpolated** bias terms for complete correction.  
 
----
 
 ✔ **First Inversion (Without Temporal Smoothing)**  
    - Estimates bias terms that can be directly corrected from observed loop closures.  
@@ -54,7 +54,6 @@ The phase bias estimation follows an **empirical mitigation strategy** (Maghsoud
 ✔ `X_base_ifgs_biases.npy` – Stores estimated phase bias terms for base interferograms.  
 ✔ Saved in: `Data/` directory (under `output_path` from `config.txt`).  
 
----
 
 ## 🖥 **Console Output Example**
 ```bash
@@ -92,3 +91,4 @@ Progress: [================================================= ]99%
 Second inversion (with temporal smoothing constraints) completed.
 
 Inversion process completed. Results saved to: /work/scratch-pw2/earyma/Data/X_base_ifgs_biases.npy
+---
