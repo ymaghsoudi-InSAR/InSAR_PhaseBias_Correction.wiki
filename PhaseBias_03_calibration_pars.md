@@ -81,7 +81,7 @@ Mean of the 176th a(2) is 0.328478
 
 ```
 
-## ✅ 2. Visualisations
+## 📊 2. Visualisations
 
 The script generates various plots to analyze the estimated **a_n** values. These include:
 
