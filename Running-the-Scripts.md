@@ -2,7 +2,7 @@
 
 This guide provides step-by-step instructions on how to run the scripts in this repository using the **test dataset**. Each script's purpose, expected inputs, and sample outputs are provided for reference.
 
-## 📌 Overview of the Scripts
+## Overview of the Scripts
 
 Below is a brief introduction to each script in the phase bias correction workflow. Click on each link for a detailed explanation, input/output requirements, and example results.
 
