@@ -92,3 +92,6 @@ Second inversion (with temporal smoothing constraints) completed.
 
 Inversion process completed. Results saved to: /work/scratch-pw2/earyma/Data/X_base_ifgs_biases.npy
 ---
+## 🏁 Next Steps
+After solving for the bias terms, you can proceed to the next step:
+👉 [PhaseBias_05_Correction.py](https://github.com/ymaghsoudi-InSAR/InSAR_PhaseBias_Correction/wiki/PhaseBias_05_Correction.py) to correct the interferograms for the bias.
