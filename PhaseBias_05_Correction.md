@@ -59,7 +59,7 @@ where:
 
 ### 📂 Console Output
 
-
+```bash
 estimate_an_values is  no
 Using default 'an' values from the config file.
 Final value - a1: 0.5
@@ -75,3 +75,5 @@ Correcting the interferograms...
 Writing the corrected interferograms to /work/scratch-pw2/earyma/GEOC
 Progress: [================================================= ] 99%
 All corrected interferograms have been written to disk.
+
+```
