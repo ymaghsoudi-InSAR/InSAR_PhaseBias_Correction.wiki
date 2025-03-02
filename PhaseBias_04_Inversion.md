@@ -4,7 +4,7 @@ This script estimates **phase bias terms** for the base interferograms using sho
 
 ---
 
-## 📌 Workflow
+## ⚙ Workflow
 
 ### **1️⃣ Masking Noisy Loop Closures**
 ✔ A **moving average** is applied to account for seasonal fluctuations.  
