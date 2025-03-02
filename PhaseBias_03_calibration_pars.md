@@ -2,7 +2,7 @@
 
 This script estimates the **calibration parameters (a_n)** using the loop closures calculated in the previous step.
 
-## 🔹 Overview
+## ⚙ Overview
 The calibration parameters **a_n** are estimated by computing the ratio between:
 - The long-term loop closure of the interferogram of interest.
 - The long-term loop closure for the **base interferogram**.
