@@ -1,5 +1,7 @@
 # 🌀 PhaseBias_02_Loop_Closures.py
 
+## ⚙ Workflow
+
 This script calculates **loop closures (Δφ)** as our key observations for phase bias estimation using the interferograms imported in the first step. Loop closures, Δφ, are calculated for the epochs between `i` and `k` and are defined as:
 
 $$
@@ -11,8 +13,10 @@ Where:
 - **|.|₂π**: Indicates that the result is wrapped modulo 2π (i.e., values range from -π to π).
 
 ---
+### **1️⃣ Inputs**  
 
-## 📂 Outputs
+### **2️⃣ Outputs**  
+
 The script generates the following files:
 
 | **Output File** | **Description** |
@@ -34,7 +38,7 @@ python PhaseBias_02_Loop_Closures.py
 
 ```
 
-## 📊 Example Console Output
+### 🖥 Console Output
 Below is an example of the script execution using the test dataset:
 
 ```ini
