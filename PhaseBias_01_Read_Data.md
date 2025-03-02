@@ -1,4 +1,4 @@
-## PhaseBias_01_Read_Data.py  
+## 🌀 PhaseBias_01_Read_Data.py  
 
 The first script in the pipeline, **`PhaseBias_01_Read_Data.py`**, automates the process of **retrieving wrapped interferograms and coherence data** from either:
 - The **COMET-LiCS web portal** (if `LiCSAR_data = yes`).
