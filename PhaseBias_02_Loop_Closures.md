@@ -14,6 +14,7 @@ Where:
 
 ---
 ### **1️⃣ Inputs**  
+✔ Original Wrapped Interferograms & Coherence Data (from [PhaseBias_01_Read_Data.py](https://github.com/ymaghsoudi-InSAR/InSAR_PhaseBias_Correction/wiki/PhaseBias_01_Read_Data)).
 
 ### **2️⃣ Outputs**  
 
